@@ -113,7 +113,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('GrowOS', style: Theme.of(context).textTheme.titleMedium),
+                Text('FarmOS', style: Theme.of(context).textTheme.titleMedium),
                 Row(
                   children: [
                     PulseDot(color: AppColors.accent, size: 5),
