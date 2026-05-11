@@ -1,6 +1,0 @@
-id,name,species,growthStage,tempMin,tempMax,humidityMin,humidityMax,phMin,phMax,ecMin,ecMax,daysInStage,healthScore
-p1,Lettuce A,Lactuca sativa,vegetative,18,24,60,70,6.0,7.0,0.8,1.6,12,87
-p2,Basil B,Ocimum basilicum,flowering,20,28,55,75,5.5,6.5,1.0,1.6,7,74
-p3,Spinach C,Spinacia oleracea,seedling,15,20,60,80,6.0,7.0,1.8,2.3,3,91
-p4,Kale D,Brassica oleracea,vegetative,15,22,55,75,6.0,7.5,1.6,2.5,18,79
-p5,Mint E,Mentha spicata,mature,18,26,65,85,6.0,7.0,1.2,2.0,30,95
